@@ -1,0 +1,441 @@
+/* ==================================
+   GENERAL CSS AND SELECTORS
+================================== */
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Class Selector */
+.section {
+    background-color: white;
+    margin: 25px 0;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* ID Selector */
+#special {
+    color: #e63946;
+    font-weight: bold;
+}
+
+/* Group Selector */
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+
+/* ==================================
+   HEADER AND NAVIGATION
+================================== */
+
+.header {
+    background: linear-gradient(135deg, #14213d, #4361ee);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+}
+
+.navbar {
+    background-color: #14213d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffd166;
+}
+
+
+/* ==================================
+   MAIN CONTAINER
+================================== */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+
+/* ==================================
+   1. CSS SELECTORS
+================================== */
+
+.highlight {
+    color: #4361ee;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#special {
+    background-color: #ffe5e5;
+    padding: 10px;
+}
+
+.demo-btn {
+    background-color: #4361ee;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.demo-btn:hover {
+    background-color: #14213d;
+}
+
+
+/* ==================================
+   2. CSS UNITS
+================================== */
+
+.unit-box {
+    width: 50%;
+    background-color: #e0fbfc;
+    padding: 2em;
+    border: 2px solid #219ebc;
+    font-size: 1rem;
+}
+
+.unit-box p {
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+
+
+/* ==================================
+   3. CSS COLORS AND COLOR SCHEMES
+================================== */
+
+.color-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.color-box {
+    padding: 30px;
+    flex: 1 1 120px;
+    text-align: center;
+    color: white;
+    border-radius: 8px;
+}
+
+.red {
+    background-color: #e63946;
+}
+
+.blue {
+    background-color: rgb(29, 53, 87);
+}
+
+.green {
+    background-color: #2a9d8f;
+}
+
+.purple {
+    background-color: hsl(270, 60%, 50%);
+}
+
+
+/* ==================================
+   4. CSS TYPOGRAPHY
+================================== */
+
+.typography {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    color: #4361ee;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.text-style {
+    font-size: 18px;
+    font-style: italic;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+
+/* ==================================
+   5. BOX MODEL AND BOX SIZING
+================================== */
+
+.box-model {
+    width: 300px;
+    max-width: 100%;
+    padding: 25px;
+    border: 5px solid #4361ee;
+    margin: 20px auto;
+    background-color: #caf0f8;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.note {
+    color: #555;
+    margin-top: 15px;
+}
+
+
+/* ==================================
+   6. CSS POSITION PROPERTY
+================================== */
+
+.position-container {
+    position: relative;
+    min-height: 200px;
+    background-color: #edf2f4;
+    padding: 15px;
+}
+
+.static-box {
+    position: static;
+    background-color: #2a9d8f;
+    color: white;
+    padding: 10px;
+    width: 120px;
+}
+
+.relative-box {
+    position: relative;
+    left: 30px;
+    top: 10px;
+    background-color: #4361ee;
+    color: white;
+    padding: 10px;
+    width: 120px;
+}
+
+.absolute-box {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    background-color: #e63946;
+    color: white;
+    padding: 10px;
+}
+
+
+/* ==================================
+   7. Z-INDEX AND STACKING ORDER
+================================== */
+
+.z-container {
+    position: relative;
+    height: 180px;
+}
+
+.z-box {
+    position: absolute;
+    width: 150px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+}
+
+.box-one {
+    background-color: #e63946;
+    left: 20px;
+    top: 10px;
+    z-index: 1;
+}
+
+.box-two {
+    background-color: #4361ee;
+    left: 80px;
+    top: 40px;
+    z-index: 2;
+}
+
+.box-three {
+    background-color: #2a9d8f;
+    left: 140px;
+    top: 70px;
+    z-index: 3;
+}
+
+
+/* ==================================
+   8. DECORATIVE CSS PROPERTIES
+================================== */
+
+.decoration {
+    padding: 30px;
+    text-align: center;
+    background: linear-gradient(45deg, #4361ee, #7209b7);
+    color: white;
+    border: 3px solid #14213d;
+    border-radius: 20px;
+    box-shadow: 5px 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.decoration h3 {
+    text-decoration: underline;
+}
+
+
+/* ==================================
+   9. FLEXBOX ALIGNMENT PROPERTIES
+================================== */
+
+.flex-container {
+    display: flex;
+
+    /* Main Axis Alignment */
+    justify-content: space-around;
+
+    /* Cross Axis Alignment */
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 15px;
+
+    min-height: 150px;
+    background-color: #e0fbfc;
+    padding: 20px;
+}
+
+.flex-container div {
+    background-color: #4361ee;
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+
+/* ==================================
+   10. FLEX PROPERTIES AND SHORTHAND
+================================== */
+
+.flex-shorthand {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background-color: #edf2f4;
+}
+
+.flex-item {
+    background-color: #2a9d8f;
+    color: white;
+    padding: 25px;
+    text-align: center;
+
+    /* flex: grow shrink basis */
+    flex: 1 1 100px;
+}
+
+
+/* ==================================
+   11. CSS GRID ROW AND COLUMN
+================================== */
+
+.grid-container {
+    display: grid;
+
+    /* Three Columns */
+    grid-template-columns: repeat(3, 1fr);
+
+    /* Two Rows */
+    grid-template-rows: repeat(2, 100px);
+
+    gap: 12px;
+}
+
+.grid-item {
+    background-color: #4361ee;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Grid Column and Row */
+.item1 {
+    grid-column: 1 / 3;
+    grid-row: 1;
+}
+
+
+/* ==================================
+   FOOTER
+================================== */
+
+.footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .header h1 {
+        font-size: 1.8rem;
+    }
+
+    .unit-box {
+        width: 100%;
+    }
+
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .flex-shorthand {
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+}
