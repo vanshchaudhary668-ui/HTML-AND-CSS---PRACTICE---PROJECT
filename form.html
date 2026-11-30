@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        p {
+            text-align: center;
+            color: gray;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 7px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .rating label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 10px;
+        }
+
+        .rating input {
+            width: auto;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 25px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #5145cd;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Feedback Form</h2>
+    <p>Share your details and valuable feedback with us.</p>
+
+    <form action="#" method="post">
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+               placeholder="Enter your name" required>
+
+        <label>Email Address:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               placeholder="Enter your phone number">
+
+        <label>Gender:</label>
+        <select name="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Feedback Category:</label>
+        <select name="category" required>
+            <option value="">Select Category</option>
+            <option>Website Experience</option>
+            <option>Customer Service</option>
+            <option>Product Feedback</option>
+            <option>Suggestions</option>
+            <option>Other</option>
+        </select>
+
+        <label>Rate Our Service:</label>
+
+        <div class="rating">
+            <label><input type="radio" name="rating" value="Excellent"> Excellent</label>
+            <label><input type="radio" name="rating" value="Good"> Good</label>
+            <label><input type="radio" name="rating" value="Average"> Average</label>
+            <label><input type="radio" name="rating" value="Poor"> Poor</label>
+        </div>
+
+        <label>Your Feedback:</label>
+        <textarea name="feedback"
+                  placeholder="Write your feedback here..."
+                  required></textarea>
+
+        <label>Suggestions:</label>
+        <textarea name="suggestions"
+                  placeholder="Write your suggestions..."></textarea>
+
+        <button type="submit">Submit Details</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
